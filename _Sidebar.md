@@ -1,2 +1,2 @@
 
-* [CognitiveDave - site](https://cognitivedave.github.io/)
+[CognitiveDave - site](https://cognitivedave.github.io/)
